@@ -6,8 +6,8 @@ A shim is initialized when called as a `eeshim_model` magic method. Three argume
 @param  closure  $onFail     optional
 ```
 
-### At Initialization vs. Helper Methods
-Parameters must be passed in at the time of initialization. Success and Fail closures can also be defined at this time, or after initialization via helper methods.
+### Initialization Arguments vs. Helper Methods
+`$params` must be passed in at the time of initialization. Success and Fail closures can also be defined at this time, or after initialization via helper methods.
 
 **At Initialization**
 ```php
@@ -28,8 +28,10 @@ ee()->eeshim_model->myShim(
 ```php
 $obj = ee()->eeshim_model->myShim($params);
 
-$obj->setOnFail(function($successData) 
+$obj->setOnFail(function($errors, $errorData) 
 { 
-    // deal with success data 
+    // deal with errors
 });
+
+$obj->run();
 ```
