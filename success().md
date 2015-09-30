@@ -1,17 +1,18 @@
 ```
-@param  array
+@param  array  Any array defined inside run() and passed to $this->success() 
 @return mixed
 function success($data)
 ```
 
-At any point in your [[run()]] method, you can invoke `$this->success()` to stop execution and invoke the success closure. 
+At any point in your [[run()]] method, you can invoke `success()` to stop execution and invoke the success closure. 
 
 ```php
-function run()
+class eeshim_myShim extends eeshim_parent
 {
-    if($this->getParam('timeToCheck') > time())
-        return $this->success(array('msg' => 'That timestamp is from the future'));
+    function run()
+    {
+        if($this->getParam('timeToCheck') > time())
+            return $this->success(array('msg' => 'That timestamp is from the future'));
+    }
 }
 ```
-
-See comments on [[Closure Invocation]].
