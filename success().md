@@ -1,7 +1,7 @@
-```php
-@param array
+```
+@param  array
 @return mixed
-success($data)
+function success($data)
 ```
 
 At any point in your [[run()]] method, you can invoke `$this->success()` to stop execution and invoke the success closure. 
