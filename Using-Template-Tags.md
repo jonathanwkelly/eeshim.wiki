@@ -20,6 +20,11 @@ class eeshim_formatName extends eeshim_parent
     }
 }
 /*  tag usage:
-    {exp:eeshim:formatName first="Jonathan" last="Kelly" prefix="Mr." suffix=""}
+    {exp:eeshim:formatName 
+        first="Jonathan" 
+        last="Kelly" 
+        prefix="Mr." 
+        suffix=""
+    }
 */
 ```
