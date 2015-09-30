@@ -1,5 +1,5 @@
 ```
-@param  array  $errors 
+@param  string|array  $errors 
 @param  array  $errorData
 @return mixed
 function fail($errors, $errorData)
@@ -12,8 +12,8 @@ class eeshim_myShim extends eeshim_parent
 {
     function run()
     {
-        if($this->getParam('timeToCheck') > time())
-            return $this->success(array('msg' => 'That timestamp is from the future'));
+        if($this->getParam('timeToCheck') < time())
+            return $this->fail('That ship has sailed');
     }
 }
 ```
