@@ -11,5 +11,6 @@
 * [[getErrors()]]
 * [[getErrorData()]]
 
-**Example Usage**
+**Tutorials**
+* [[Closure Invocation]]
 * [[Using Template Tags]]
