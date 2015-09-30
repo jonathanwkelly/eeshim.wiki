@@ -1,3 +1,5 @@
+[[Initialization]]
+
 **Shim Methods**
 * [[run()]]
 * [[success()]]
@@ -12,6 +14,5 @@
 * [[getErrorData()]]
 
 **Tutorials**
-* [[Initialization]]
 * [[Closure Invocation]]
 * [[Using Template Tags]]
