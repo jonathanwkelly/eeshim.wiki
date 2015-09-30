@@ -12,5 +12,6 @@
 * [[getErrorData()]]
 
 **Tutorials**
+* [[Initialization]]
 * [[Closure Invocation]]
 * [[Using Template Tags]]
