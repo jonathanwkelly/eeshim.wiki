@@ -1,10 +1,10 @@
 ```
-@param  array  Any array defined inside run() and passed to $this->success() 
+@param  array
 @return mixed
 function success($data)
 ```
 
-At any point in your [[run()]] method, you can invoke `success()` to stop execution and invoke the success closure. 
+At any point in your [[run()]] method, you can invoke `success()` to stop execution and invoke the closure. 
 
 ```php
 class eeshim_myShim extends eeshim_parent
