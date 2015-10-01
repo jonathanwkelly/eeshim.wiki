@@ -1,6 +1,7 @@
 ```
 @param   string  $name
 @return  mixed 
+@access  protected
 ```
 
 ```php
