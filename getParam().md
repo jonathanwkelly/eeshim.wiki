@@ -1,7 +1,6 @@
 ```
 @param string $name
 @return mixed 
-protected function getParam($name)
 ```
 
 ```php
