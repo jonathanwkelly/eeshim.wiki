@@ -1,6 +1,6 @@
 ```
-@param string $name
-@return mixed 
+@param   string  $name
+@return  mixed 
 ```
 
 ```php
