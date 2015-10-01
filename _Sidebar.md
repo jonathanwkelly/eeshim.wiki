@@ -1,11 +1,14 @@
 [[Initialization]]
 
-**Shim Class: Methods**
+**Shim Class Methods**
 * [[run()]]
+
+**Inherited Methods**
+* [[getParam()]]
 * [[success()]]
 * [[fail()]]
 
-**Shim Class: Helper Methods**
+**Helper Methods**
 * [[setOnSuccess()]]
 * [[getSuccessData()]]
 * [[setOnFail()]]
