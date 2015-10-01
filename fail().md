@@ -2,7 +2,6 @@
 @param  string|array  $errors 
 @param  array  $errorData
 @return mixed
-protected function fail($errors, $errorData)
 ```
 
 At any point in your [[run()]] method, you can invoke `fail()` to stop execution and invoke the closure. 
