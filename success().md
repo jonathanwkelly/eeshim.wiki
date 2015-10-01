@@ -1,6 +1,7 @@
 ```
-@param  array
-@return mixed
+@param   array
+@return  mixed
+@access  protected
 ```
 
 At any point in your [[run()]] method, you can call `success()` to stop execution and invoke the closure. 
