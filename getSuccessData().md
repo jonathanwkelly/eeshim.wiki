@@ -3,6 +3,7 @@
 ```
 @param   void
 @return  array 
+@access  public
 ```
 
 ```php
