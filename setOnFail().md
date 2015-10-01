@@ -1,9 +1,9 @@
 > _NOTE: Helper methods are inherited from the parent class. No need to create them in your shim class._
 
 ```
-@param closure $func
-@return object $this (chainable)
-public function setOnFail($func)
+@param   closure  $func
+@return  object   $this (chainable)
+@access  public
 ```
 
 The callback will receive two arguments. The first is an array of error messages and the second an array of error data.
