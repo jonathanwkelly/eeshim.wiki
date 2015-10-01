@@ -1,5 +1,3 @@
-> _NOTE: Helper methods are inherited from the parent class. No need to create them in your shim class._
-
 ```
 @param string $name
 @return mixed 
