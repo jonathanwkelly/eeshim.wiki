@@ -1,7 +1,6 @@
 ```
 @param  array
 @return mixed
-protected function success($data)
 ```
 
 At any point in your [[run()]] method, you can call `success()` to stop execution and invoke the closure. 
