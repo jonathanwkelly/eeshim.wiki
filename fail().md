@@ -1,7 +1,8 @@
 ```
-@param  string|array  $errors 
-@param  array  $errorData
-@return mixed
+@param   string|array  $errors 
+@param   array   $errorData
+@return  mixed
+@access  protected
 ```
 
 At any point in your [[run()]] method, you can invoke `fail()` to stop execution and invoke the closure. 
