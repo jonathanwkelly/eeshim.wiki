@@ -1,9 +1,9 @@
 > _NOTE: Helper methods are inherited from the parent class. No need to create them in your shim class._
 
 ```
-@param void
-@return boolean
-protected function hasErrors()
+@param   void
+@return  boolean
+@access  public
 ```
 
 ```php
