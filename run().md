@@ -1,6 +1,7 @@
 ```
-@param  void
-@return mixed
+@param   void
+@return  mixed
+@access  public
 public function run()
 ```
 Depending on what the shim is meant to do, you may or may not need to invoke the success/fail closures. For instance, if we are simply trimming content and returning, our `run()` method can return the trimmed content and we're done. For shims that use logic to determine if processing was a success or failure, we would want to call the [[success()]] or [[fail()]] methods at some point.
@@ -8,7 +9,7 @@ Depending on what the shim is meant to do, you may or may not need to invoke the
 ```php
 class eeshim_myShim extends eeshim_parent
 {
-    function run()
+    public function run()
     {
         // bad
         if($this->getParam('val') !== 5)
