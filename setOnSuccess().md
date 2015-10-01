@@ -11,7 +11,7 @@ The callback will receive a single argument as an array.
 ```php
 $obj = ee()->eeshim_model->myShim($params);
 
-$obj->setOnSuccess(function($successData)
+$obj->setOnSuccess(function($data)
 {
     // ...
 });
