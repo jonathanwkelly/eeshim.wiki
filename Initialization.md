@@ -17,7 +17,7 @@ ee()->eeshim_model->myShim(
     {
         // deal with success data
     }, 
-    function($errors)
+    function($errors, $errorData)
     {
         // deal with errors
     }
